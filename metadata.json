@@ -1,0 +1,11 @@
+{
+  "name": "MockAI Studio",
+  "description": "Live face-to-face video mock interview coach powered by real-time audio, webcam presence analysis, CV and job description cross-referencing, and comprehensive interview scorecards.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
